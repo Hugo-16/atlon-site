@@ -1,0 +1,39 @@
+/* ATLON — tokens do Brand Book (Electric Force).
+   Distribuição: 65% preto · 20% branco · 10% lime · 5% grafite.
+   O lime é acento (CTAs, destaques, símbolo), nunca preenchimento dominante. */
+:root {
+  --lime: #c8ff00;      /* Electric Lime — destaques, CTAs, símbolo */
+  --black: #111111;     /* Carbon Black — fundo principal */
+  --white: #f5f5f0;     /* Off White — textos e fundos claros */
+  --graphite: #343434;  /* Graphite — cards e superfícies */
+
+  --black-2: #0b0b0b;
+  --line: rgba(245, 245, 240, 0.12);
+  --line-strong: rgba(245, 245, 240, 0.22);
+  --muted: rgba(245, 245, 240, 0.64);
+  --lime-soft: rgba(200, 255, 0, 0.14);
+
+  /* Tipografia (proposta a validar no brand book) */
+  --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  --fs-hero: clamp(2.9rem, 8.4vw, 7.4rem);
+  --fs-h2: clamp(2rem, 4.6vw, 3.6rem);
+  --fs-h3: clamp(1.25rem, 1.8vw, 1.5rem);
+  --fs-body: 1.0625rem;
+  --fs-small: 0.875rem;
+  --fs-mono: 0.78rem;
+
+  --radius: 4px;
+  --container: 1240px;
+  --pad: max(5vw, 18px);
+
+  /* Identidade de movimento (motion-design skill: material rígido/metal → sem overshoot) */
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-quick: 160ms;
+  --dur-std: 420ms;
+  --dur-slow: 900ms;
+
+  color-scheme: dark;
+}
