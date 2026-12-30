@@ -1,17 +1,19 @@
-/* ATLON — tokens do Brand Book (Electric Force).
-   Distribuição: 65% preto · 20% branco · 10% lime · 5% grafite.
-   O lime é acento (CTAs, destaques, símbolo), nunca preenchimento dominante. */
+/* ATLON — paleta Amarelo e preto (escolhida em 30/12/2026, substitui a do Brand Book no site).
+   O amarelo é acento (CTAs, destaques, símbolo), nunca preenchimento dominante.
+   App.jsx repete accent, surface-2 e white em hex (canvas e React Bits): mude nos dois lugares. */
 :root {
-  --lime: #c8ff00;      /* Electric Lime — destaques, CTAs, símbolo */
-  --black: #111111;     /* Carbon Black — fundo principal */
-  --white: #f5f5f0;     /* Off White — textos e fundos claros */
-  --graphite: #343434;  /* Graphite — cards e superfícies */
+  --accent: #ffc629;    /* Amarelo — botões, destaques, símbolo */
+  --detail: #ffe08a;    /* Amarelo claro — rótulos, hovers e detalhes */
+  --black: #101012;     /* Preto — fundo principal e texto dos botões */
+  --white: #f7f5ef;     /* Off-white — textos */
+  --surface: #1f1f23;   /* Cards e superfícies */
 
-  --black-2: #0b0b0b;
-  --line: rgba(245, 245, 240, 0.12);
-  --line-strong: rgba(245, 245, 240, 0.22);
-  --muted: rgba(245, 245, 240, 0.64);
-  --lime-soft: rgba(200, 255, 0, 0.14);
+  --surface-2: #34343a; /* Superfície sobre superfície (hover, balões, pontos) */
+  --black-2: #0a0a0c;
+  --line: rgba(247, 245, 239, 0.12);
+  --line-strong: rgba(247, 245, 239, 0.22);
+  --muted: rgba(247, 245, 239, 0.64);
+  --accent-soft: rgba(255, 198, 41, 0.14);
 
   /* Tipografia (proposta a validar no brand book) */
   --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;

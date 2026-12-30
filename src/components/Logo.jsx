@@ -5,7 +5,7 @@ export const MONOLITH_POINTS = [
 ];
 export const MONOLITH_PATH = 'M0 179 90 0h103l90 179H177L107 37 88 75l47 104z';
 
-export function Symbol({ size = 28, color = 'var(--lime)', title }) {
+export function Symbol({ size = 28, color = 'var(--accent)', title }) {
   return (
     <svg width={size * (283 / 179)} height={size} viewBox="0 0 283 179" role={title ? 'img' : undefined} aria-hidden={title ? undefined : true} aria-label={title}>
       <path d={MONOLITH_PATH} fill={color} />
