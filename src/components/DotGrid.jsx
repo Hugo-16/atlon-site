@@ -1,7 +1,7 @@
 'use client';
 
 // DotGrid — React Bits (JavaScript + CSS). Fonte original mantida; apenas os
-// valores padrão de cor foram ajustados para a paleta Electric Force da ATLON.
+// valores padrão de cor foram ajustados para a paleta Amarelo e preto da ATLON.
 import { useEffect, useRef } from 'react';
 
 import './DotGrid.css';
@@ -123,8 +123,8 @@ const compile = (gl, type, source) => {
 const DotGrid = ({
   dotSize = 5,
   gap = 18,
-  baseColor = '#343434',
-  activeColor = '#C8FF00',
+  baseColor = '#34343A',
+  activeColor = '#FFC629',
   proximity = 140,
   strength = 1,
   bounce = 0.6,

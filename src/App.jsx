@@ -23,8 +23,8 @@ const EASE = 'expo.out';
 const ICONS = { automation: IconAutomation, intelligence: IconIntelligence, geo: IconGeo, web: IconWeb };
 
 const DOT_PROPS = {
-  baseColor: '#343434',
-  activeColor: '#C8FF00',
+  baseColor: '#34343A',
+  activeColor: '#FFC629',
   dotSize: 3,
   gap: 22,
   proximity: 150,
@@ -34,7 +34,7 @@ const DOT_PROPS = {
   swell: 0.9
 };
 
-const LIME = '#C8FF00';
+const ACCENT = '#FFC629';
 const SCRAMBLE = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789/<>_#';
 
 // Texto que "decodifica" no hover (menus) ou ao entrar na tela (rótulos de seção)
@@ -47,7 +47,7 @@ function Scramble({ text, on = 'hover' }) {
       speed={on === 'view' ? 32 : 28}
       maxIterations={8}
       characters={SCRAMBLE}
-      scrambleColor={LIME}
+      scrambleColor={ACCENT}
     />
   );
 }
@@ -185,7 +185,7 @@ export default function App() {
         </nav>
         <span className="nav__cta">
           <Magnet padding={60} magnetStrength={4}>
-            <a href="#contato" className="btn btn--lime btn--sm">
+            <a href="#contato" className="btn btn--accent btn--sm">
               Transforme seu negócio
             </a>
           </Magnet>
@@ -200,15 +200,15 @@ export default function App() {
         items={MENU_ITEMS}
         displaySocials={false}
         displayItemNumbering
-        colors={['#1c1c1c', '#343434']}
-        accentColor={LIME}
-        menuButtonColor="#F5F5F0"
-        openMenuButtonColor="#F5F5F0"
+        colors={['#1F1F23', '#FFC629']}
+        accentColor={ACCENT}
+        menuButtonColor="#F7F5EF"
+        openMenuButtonColor="#F7F5EF"
         changeMenuColorOnOpen={false}
         onMenuOpen={() => document.documentElement.classList.add('menu-open')}
         onMenuClose={() => document.documentElement.classList.remove('menu-open')}
         footer={
-          <a href="#contato" className="btn btn--lime">
+          <a href="#contato" className="btn btn--accent">
             Transforme seu negócio <Arrow />
           </a>
         }
@@ -231,7 +231,7 @@ export default function App() {
               </p>
               <div className="hero__ctas">
                 <Magnet padding={70} magnetStrength={4}>
-                  <a href="#contato" className="btn btn--lime">
+                  <a href="#contato" className="btn btn--accent">
                     Transforme seu negócio <Arrow />
                   </a>
                 </Magnet>
@@ -291,11 +291,11 @@ export default function App() {
                     key={s.id}
                     role="article"
                     className="card reveal"
-                    spotlightColor={LIME}
+                    spotlightColor={ACCENT}
                     intensity={0.12}
                     spotlightSize={280}
                     borderGlow={0.5}
-                    style={{ '--spotlight-card-surface': 'var(--black)', '--spotlight-card-border': 'transparent', '--spotlight-card-shadow': 'none' }}
+                    style={{ '--spotlight-card-surface': 'var(--surface)', '--spotlight-card-border': 'transparent', '--spotlight-card-shadow': 'none' }}
                   >
                     <div className="card__top">
                       <span className="card__icon">
@@ -487,8 +487,8 @@ export default function App() {
                     O que você quer resolver?
                     <textarea name="mensagem" rows="3" />
                   </label>
-                  <ClickSpark className="form__spark" sparkColor={LIME} sparkCount={10} sparkRadius={26} sparkSize={10} duration={450}>
-                    <button className="btn btn--lime" type="submit">
+                  <ClickSpark className="form__spark" sparkColor={ACCENT} sparkCount={10} sparkRadius={26} sparkSize={10} duration={450}>
+                    <button className="btn btn--accent" type="submit">
                       Enviar <Arrow />
                     </button>
                   </ClickSpark>
